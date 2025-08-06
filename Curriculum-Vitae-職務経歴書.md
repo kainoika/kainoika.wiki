@@ -80,7 +80,7 @@
 ### 個人開発
 | リポジトリ名                                         | 使用技術 | 概要 |
 | ---------------------------------------------------- | ---- | ---- |
-| [geicacheck](https://github.com/kainoika/geicacheck) | Nuxt 3, Vue 3, TypeScript, Firebase, Tailwind CSS |      |
+| [geicacheck](https://github.com/kainoika/geicacheck) | Nuxt 3, Vue 3, TypeScript, Firebase, Tailwind CSS |  同人イベントのサークルチェックを効率よく行うためのサービス    |
 
 ## 自己PR
 私の強みは、フロントエンドからバックエンド、インフラまで幅広い技術領域でユーザー視点を持った開発ができることです。  
